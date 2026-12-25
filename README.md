@@ -61,7 +61,7 @@ To develop an immersive and scalable interview preparation system using AR/VR co
 
 ## 📸 System Flow
 
-![System Flow](screenshots/system_flow.png)
+![System Flow](Screenshots/system_flow.png)
 
 ---
 
@@ -82,7 +82,7 @@ Large 3D asset files have been excluded to maintain repository size.
 
 ## 📄 Documentation
 
-Detailed research paper is available in the **docs/** folder.
+Detailed research paper is available in the **Docs/** folder.
 
 ---
 
